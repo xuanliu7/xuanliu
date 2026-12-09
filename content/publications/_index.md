@@ -23,6 +23,8 @@ Peer-reviewed publications, in reverse chronological order.
 
 #### Co-Authored Publications
 
+- Oxford, C. R., Zhu, H., Mehrotra, M., **Liu, X.**, Ren, Y., Arnott, M., … Martin, R. V. (2026). Gravimetrically Measured Water Content of Filter Sampled Fine Particulate Matter at Low Relative Humidity: Insight from the Surface Particulate Matter Network (SPARTAN). *Atmospheric Measurement Techniques*, 19(23), 7933-7949. [doi.org/10.5194/amt-19-7933-2026](https://doi.org/10.5194/amt-19-7933-2026)
+
 - Eom, S., Yeo, M. J., Lee, D., Koo, J. H., Kim, J., Ren, Y., Oxford, C. R., **Liu, X.**, … Park, S. S. (2026). Contrasting long-range transport signals of metropolitan PM2.5 in South Korea detected by SPARTAN observations. *Atmospheric Pollution Research*, 17(8), 103088. [doi.org/10.1016/j.apr.2026.103088](https://doi.org/10.1016/j.apr.2026.103088)
 
 - Zhang, D., Martin, R. V., **Liu, X.**, Van Donkelaar, A., Oxford, C. R., Li, Y., … Windwer, E. (2025). Improving annual fine mineral dust representation from the surface to the column in GEOS-Chem 14.4.1. *Geoscientific Model Development*, 18(19), 6767-6803. [doi.org/10.5194/gmd-18-6767-2025](https://doi.org/10.5194/gmd-18-6767-2025)
